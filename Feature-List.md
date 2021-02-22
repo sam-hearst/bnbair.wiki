@@ -15,16 +15,17 @@
 - Users can view a list of spots in that destination
 - Users can view a list of spots and destinations on the homepage
 - Users can search for spots by destination
+- Hosts can create, update and delete their spot
 
 ## 4. Bookings
 - Logged-in users can book spots
 - Logged-in users can earmark spots
-- Logged-in users can add spots (become a host) 
+- Logged-in users can create, update, and delete their booking
 
 ## 5. Reviews
 - Logged in users can rate a spot
 - Logged in users can review a spot
-- Logged in users can edit and delete their reviews
+- Logged in users can edit, update, and delete their reviews
 - Users can see other reviews (ordered by date)
 
 ## 6.  Spots search (Google Maps on search)
